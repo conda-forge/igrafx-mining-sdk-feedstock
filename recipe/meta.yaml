@@ -1,5 +1,5 @@
 {% set name = "igrafx-mining-sdk" %}
-{% set version = "2.38.1" %}
+{% set version = "2.39.0" %}
 {% set python_min = "3.11" %}
 
 
@@ -8,8 +8,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/igrafx_mining_sdk-{{ version }}.tar.gz
-  sha256: 7f114ee5a95ca89352035235078116da8931115d1e562783e51274fdb99e9ee9
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/igrafx_mining_sdk-{{ version }}.tar.gz
+  sha256: 93b3a45dd8518f52ea8638f7d3204670bee18d4bc5efe123ee6636aa90ab32ac
 
 build:
   number: 0
