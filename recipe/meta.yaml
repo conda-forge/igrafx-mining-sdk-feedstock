@@ -24,16 +24,16 @@ requirements:
   run:
     - python >={{ python_min }}
     - jaydebeapi >=1.2.3,<2.0.0
-    - jpype1 ==1.5.0
+    - jpype1 >=1.5.0,<2.0.0
     - networkx >=3.3.0,<3.6.1
     - numpy >=1.25.0,<3.0.0
     - pandas >=2.0.3,<4.0.0
     - pydruid ==0.6.9
-    - python-dotenv ==1.2.2
-    - requests ==2.32.5
+    - python-dotenv ==1.2.4
+    - requests ==2.34.2
     - sqlalchemy ==2.0.48
     - toml ==0.10.2
-    - urllib3 >=2.5.0,<3.0.0
+    - urllib3 >=2.8.0,<3.0.0
 
 test:
   imports:
@@ -42,8 +42,7 @@ test:
     - pip check
   requires:
     - python {{ python_min }}
-    - pip ==26.0.1
-    - setuptools ==82.0.1
+    - pip
 
 about:
   home: https://github.com/igrafx/mining-python-sdk
